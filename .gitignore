@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.nupkg
+
+# source by l8z4

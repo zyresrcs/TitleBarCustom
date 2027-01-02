@@ -1,6 +1,6 @@
-# TitleBarCustom
+# TitleBarKit
 
-**TitleBarCustom** is a small WinForms library that replaces the Windows title bar with your own. You design the title bar and the buttons in the designer, and the library takes care of dragging, resizing, maximizing, minimizing and closing.
+**TitleBarKit** is a small WinForms library that replaces the Windows title bar with your own. You design the title bar and the buttons in the designer, and the library takes care of dragging, resizing, maximizing, minimizing and closing.
 
 It works with any button, with several forms at once, and needs no external library such as Guna.
 

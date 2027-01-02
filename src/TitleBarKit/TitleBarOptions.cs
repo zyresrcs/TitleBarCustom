@@ -11,7 +11,7 @@ namespace TitleBarKit
 
         public bool WireButtonClicks { get; set; } = true;
         public bool StyleButtons { get; set; } = true;
-        public bool ShowBottomLine { get; set; } = true;
+        public bool ShowBottomLine { get; set; } = false;
         public bool DimWhenInactive { get; set; } = true;
 
         public Color WindowBorderColor { get; set; } = Color.FromArgb(56, 56, 56);

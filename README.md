@@ -212,7 +212,7 @@ Change them with `.Configure(o => ...)` before `.Apply()`:
 | `TrimDesignerCaption` | `true` | Removes the native title bar height the designer included |
 | `WireButtonClicks` | `true` | The library wires the button clicks |
 | `StyleButtons` | `true` | Paints plain WinForms `Button` controls with glyphs |
-| `ShowBottomLine` | `true` | Draws a line below the title bar |
+| `ShowBottomLine` | `false` | Draws a line below the title bar |
 | `DimWhenInactive` | `true` | Dims texts and buttons when the window loses focus |
 | `WindowBorderColor` | dark gray | Window border color (Windows 11) |
 | `BottomLineColor` | dark gray | Color of the bottom line |
